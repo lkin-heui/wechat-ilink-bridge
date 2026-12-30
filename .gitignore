@@ -1,0 +1,10 @@
+state/
+inbox/
+outbox/
+logs/
+.venv/
+login-qr.png
+login-url.txt
+__pycache__/
+proxy.env
+*.pyc
